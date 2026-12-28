@@ -1,43 +1,163 @@
-<h1 align="center">Hi 👋, I'm Khemraj Saud</h1>
-<h3 align="center">I'm a Software Engineer from Nepal 🇳🇵 with hands-on experience building modern web applications, backend systems, and RESTful APIs.</h3>
+# Hi, I'm Khemraj Saud 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=khemrajsaud&label=Profile%20views&color=0e75b6&style=flat" alt="khemrajsaud" /> </p>
+\<h3 align="center">Software Engineer | Backend Development | Web Technologies | AI & ML Enthusiast 🇳🇵\</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=khemrajsaud" alt="khemrajsaud" /></a> </p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Khemrajsaud](https://github.com/Khemrajsaud)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Khemrajsaud&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Khemrajsaud\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Khemrajsaud?tab=followers](https://github.com/Khemrajsaud?tab=followers)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/Khemrajsaud?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/Khemrajsaud?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers" />
+&#x20; \</a>
+\</p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Software+Engineer;Building+Web+Applications+%26+REST+APIs;Backend+Development+Enthusiast;Exploring+AI%2C+ML+%26+AI+Engineering](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=0E75B6\&center=true\&vCenter=true\&width=650\&lines=Software+Engineer;Building+Web+Applications+%26+REST+APIs;Backend+Development+Enthusiast;Exploring+AI%2C+ML+%26+AI+Engineering)" alt="Typing SVG" />
+\</p>
 
-- 🔭 I’m currently working on [ApplyTrack](https://github.com/Khemrajsaud/applytrack)
+---
 
-- 🌱 I’m currently learning **Fast API**
+## 👨‍💻 About Me
 
-- 👨‍💻 All of my projects are available at [https://khemrajsaud.com.np/](https://khemrajsaud.com.np/)
+I'm a Software Engineer from Nepal 🇳🇵 with hands-on experience building modern web applications, backend systems, and RESTful APIs.
 
-- 📝 I regularly write articles on [https://khemrajsaud.com.np/blogs](https://khemrajsaud.com.np/blogs)
+I have experience working with JavaScript, TypeScript, Python, React.js, Next.js, Node.js, NestJS, Django, and Django REST Framework, backed by PostgreSQL and MongoDB.
 
-- 💬 Ask me about **React, nextjs a**
+I'm passionate about software engineering, problem-solving, and building practical solutions. I'm also highly interested in Artificial Intelligence, Machine Learning, and AI Engineering.
 
-- 📫 How to reach me **khemrajsaud@gmai.com**
+- 🎓 Bachelor in Information Technology (BIT).
+- 💼 Previously worked at Genese Solution and Niijo Tech.
+- 🔭 Currently building [**ApplyTrack**](https://github.com/Khemrajsaud/applytrack).
+- 🌱 Exploring FastAPI, AI, Machine Learning, and AI Engineering.
+- 💡 Interested in Backend Engineering, System Design, and Intelligent Applications.
+- 🎯 Currently looking for Software Engineer opportunities.
+- 📫 Reach me at [**khemrajsaud@gmail.com**](mailto\:khemrajsaud@gmail.com).
 
-- 📄 Know about my experiences [https://khemrajsaud.com.np/resume.pdf](https://khemrajsaud.com.np/resume.pdf)
+---
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+## 🛠️ Tech Stack & Tools
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/khemrajsaud.com.np" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="khemrajsaud.com.np" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/khemrajsaud" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="khemrajsaud" height="30" width="40" /></a>
-<a href="https://fb.com/khemrajsaud" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="khemrajsaud" height="30" width="40" /></a>
-<a href="https://instagram.com/khemrajsaud" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="khemrajsaud" height="30" width="40" /></a>
-</p>
+### Programming Languages
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,html,css](https://skillicons.dev/icons?i=js,ts,python,html,css)" alt="Programming Languages" />
+\</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=khemrajsaud&show_icons=true&locale=en&layout=compact" alt="khemrajsaud" /></p>
+### Frontend Development
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=khemrajsaud&show_icons=true&locale=en" alt="khemrajsaud" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind](https://skillicons.dev/icons?i=react,nextjs,tailwind)" alt="Frontend Technologies" />
+\</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=khemrajsaud&" alt="khemrajsaud" /></p>
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,django,fastapi](https://skillicons.dev/icons?i=nodejs,express,nestjs,django,fastapi)" alt="Backend Technologies" />
+\</p>
+
+### Databases & ORM
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma](https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma)" alt="Databases and ORM" />
+\</p>
+
+### Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,firebase,docker,vercel,vscode](https://skillicons.dev/icons?i=git,github,postman,firebase,docker,vercel,vscode)" alt="Tools and Platforms" />
+\</p>
+
+### AI & Machine Learning — Areas of Interest
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" alt="AI and Machine Learning" />
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. ApplyTrack — Job Application Tracking Platform
+
+A full-stack platform designed to help users manage job applications, companies, interviews, follow-ups, and application statuses.
+
+**Technologies:** Next.js, TypeScript, NestJS, PostgreSQL, Prisma ORM, Clerk, JWT, Resend.
+
+- Developed a centralized dashboard for managing job applications and recruitment activities.
+- Implemented hybrid authentication using Clerk and custom email/password authentication.
+- Built OTP verification, JWT access and refresh tokens, password recovery, and RESTful APIs.
+
+[GitHub Repository](https://github.com/Khemrajsaud/applytrack)
+
+### 2. ShopCarT — E-Commerce Platform
+
+A responsive e-commerce application featuring role-based authentication and an admin dashboard.
+
+**Technologies:** Next.js, TypeScript, Tailwind CSS, MongoDB, Clerk.
+
+### 3. School Management Website
+
+A web application for managing school notices, news, and gallery content.
+
+**Technologies:** React.js, Express.js, PostgreSQL, REST APIs.
+
+### 4. Real-Time Chat Application
+
+A real-time chat application with user authentication, profile management, and messaging functionality.
+
+**Technologies:** React.js, Tailwind CSS, Express.js, MongoDB.
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Khemrajsaud&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Khemrajsaud\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Khemrajsaud&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Khemrajsaud\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages" />
+\</p>
+
+## 🔥 Contribution Streak
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Khemrajsaud&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Khemrajsaud\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+## 📈 Contribution Activity Graph
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Khemrajsaud&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Khemrajsaud\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" />
+\</p>
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Khemrajsaud&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1](https://github-profile-trophy.vercel.app/?username=Khemrajsaud\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4\&row=1)" alt="GitHub Trophies" />
+\</p>
+
+---
+
+## 📌 GitHub Overview
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/github/repos/Khemrajsaud?style=for-the-badge&logo=github&label=Public%20Repositories&color=0e75b6](https://img.shields.io/github/repos/Khemrajsaud?style=for-the-badge\&logo=github\&label=Public%20Repositories\&color=0e75b6)" alt="Total Public Repositories" />
+&#x20; \<img src="[https://img.shields.io/github/stars/Khemrajsaud?style=for-the-badge&logo=github&label=Total%20Stars&color=yellow](https://img.shields.io/github/stars/Khemrajsaud?style=for-the-badge\&logo=github\&label=Total%20Stars\&color=yellow)" alt="Total Stars" />
+&#x20; \<img src="[https://img.shields.io/github/followers/Khemrajsaud?style=for-the-badge&logo=github&label=Followers&color=blue](https://img.shields.io/github/followers/Khemrajsaud?style=for-the-badge\&logo=github\&label=Followers\&color=blue)" alt="Followers" />
+\</p>
+
+---
+
+## 🌱 Currently Exploring
+
+- Artificial Intelligence and Machine Learning.
+- AI Engineering and LLM-based applications.
+- Python and FastAPI.
+- Backend Architecture and System Design.
+- Scalable and maintainable software applications.
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="left">   \<a href="[https://linkedin.com/in/khemraj-saud-76777822a](https://linkedin.com/in/khemraj-saud-76777822a)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" height="40" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/Khemrajsaud](https://github.com/Khemrajsaud)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="40" height="40" alt="GitHub" />   \</a>   \<a href="[https://design-portfolio-tau-lovat.vercel.app/](https://design-portfolio-tau-lovat.vercel.app/)" target="\_blank">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=for-the-badge\&logo=vercel\&logoColor=white)" height="40" alt="Portfolio" />   \</a>   \<a href="[https://www.youtube.com/@MrksCode-h8g](https://www.youtube.com/@MrksCode-h8g)" target="\_blank">     \<img src="[https://img.shields.io/badge/YouTube-Mrks_Code-red?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Mrks_Code-red?style=for-the-badge\&logo=youtube\&logoColor=white)" height="40" alt="YouTube" />   \</a>   \<a href="mailto\:khemrajsaud\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" height="40" alt="Email" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<b>💻 Building. Learning. Improving. Every Day.\</b>   \<br/>   ⭐ Thanks for visiting my GitHub profile! \</p>
