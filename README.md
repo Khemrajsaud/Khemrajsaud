@@ -24,7 +24,7 @@ Software Engineer from Nepal with hands-on experience designing modern web appli
 - 🔭 **Currently building:** [ApplyTrack](https://github.com/Khemrajsaud/applytrack) — full-stack job application tracker
 - 🌱 **Exploring:** FastAPI, AI/ML, LLM Applications & System Design
 - 🎯 **Open to:** Software Engineer / Backend / Full-Stack opportunities
-- 📫 **Contact:** [khemrajsaud@gmail.com](mailto:saudkhemraj399@gmail.com)
+- 📫 **Contact:** [saudkhemraj399@gmail.com](mailto:saudkhemraj399@gmail.com)
 
 ---
 
