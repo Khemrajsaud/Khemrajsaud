@@ -98,7 +98,7 @@ Software Engineer from Nepal with hands-on experience designing modern web appli
 </p>
 
 <details>
-  <summary><b>📈 View Contribution Activity Graph</b></summary>
+  <b>📈 View Contribution Activity Graph</b>
   <br />
   <p align="center">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=Khemrajsaud&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
