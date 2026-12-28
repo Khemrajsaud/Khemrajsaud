@@ -92,19 +92,7 @@ Software Engineer from Nepal with hands-on experience designing modern web appli
 
 ### 📊 GitHub Analytics
 
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Profile Details" width="100%" />
-</p>
 
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories Per Language" width="49%" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Languages" width="49%" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Statistics" width="49%" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" width="49%" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Khemrajsaud&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
