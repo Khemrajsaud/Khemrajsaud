@@ -97,13 +97,13 @@ Software Engineer from Nepal with hands-on experience designing modern web appli
   <img src="https://streak-stats.demolab.com?user=Khemrajsaud&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<details>
-  <b>📈 View Contribution Activity Graph</b>
+
+  <summary><b>📈 View Contribution Activity Graph</b></summary>
   <br />
   <p align="center">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=Khemrajsaud&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
   </p>
-</details>
+
 
 ---
 
